@@ -1,0 +1,92 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 60px;
+
+  background: #0b0b0b;
+  border-bottom: 1px solid #222;
+  
+}
+
+.logo {
+  text-decoration: none;
+  color: #ef2020;
+  font-size: 34px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+}
+
+.watch-link {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -14px;
+
+  width: 20px;
+  height: 20px;
+
+  border-radius: 50%;
+
+  background: #ef2020;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.logout-btn {
+  padding: 8px 16px;
+
+  background: transparent;
+
+  color: white;
+
+  border: 1px solid #555;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #ef2020;
+  border-color: #ef2020;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 16px 20px;
+  }
+
+  .logo {
+    font-size: 26px;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+}
